@@ -11,6 +11,7 @@
 8. Add code changes, tests included  
 9. Post any questions or comments in <https://gitter.im/systemaccounting/mxfactorial>  
 10. [Create pull request](https://help.github.com/articles/using-pull-requests/) on GitHub  
+    * **REMINDER**: Restore the `mxfactorial` value as the project's /config.js `GCLOUD_PROJECT` variable before submitting your pull request  
 11. Code changes are recognized as 'delivered' upon fulfillment of the following criteria: 
     * the new feature functions as expected,  
     * zero other features were broken by changes, and  
