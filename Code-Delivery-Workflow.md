@@ -1,3 +1,5 @@
+**If your work strictly UI related, and does not involve server-side application and/or Datastore changes, skip steps 1, 2, 3, 6, & the 'REMINDER' on 10.**  
+
 1. Download & install the [Google Cloud SDK](https://cloud.google.com/sdk/docs/)   
 2. Execute the `gcloud auth login` command in Terminal to complete the Google Cloud Platform web-based authorization  
 3. Obtain your own project ID on the Google Cloud Platform by completing both the ***Before you begin*** checklist and the ***Download and run the app*** section of the [Using NoSQL with Node.js](https://cloud.google.com/nodejs/getting-started/using-cloud-datastore) page (see [wiki](https://github.com/systemaccounting/mxfactorial/wiki) for more documentation on Datastore)  
@@ -11,7 +13,7 @@
 8. Add code changes, tests included  
 9. Post any questions or comments in <https://gitter.im/systemaccounting/mxfactorial>  
 10. [Create pull request](https://help.github.com/articles/using-pull-requests/) on GitHub  
-    * **REMINDER**: Restore the `mxfactorial` value as the project's /config.js `GCLOUD_PROJECT` variable before submitting your pull request  
+    * **REMINDER**: Restore `mxfactorial` as the value for the `GCLOUD_PROJECT` variable in the project's /config.js before submitting your pull request  
 11. Code changes are recognized as 'delivered' upon fulfillment of the following criteria: 
     * the new feature functions as expected,  
     * zero other features were broken by changes, and  
