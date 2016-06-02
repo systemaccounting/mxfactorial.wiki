@@ -1,4 +1,4 @@
-**If your work strictly UI related, and does not involve server-side application and/or Datastore changes, skip steps 1, 2, 3, 6, & the 'REMINDER' on 10.**  
+**If your work is strictly UI related, and does not involve server-side application and/or Datastore changes, skip steps 1, 2, 3, 6, & the 'REMINDER' on 10.**  
 
 1. Download & install the [Google Cloud SDK](https://cloud.google.com/sdk/docs/)   
 2. Execute the `gcloud auth login` command in Terminal to complete the Google Cloud Platform web-based authorization  
