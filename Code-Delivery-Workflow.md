@@ -17,5 +17,19 @@
 11. Code changes are recognized as 'delivered' upon fulfillment of the following criteria: 
     * the new feature functions as expected,  
     * zero other features were broken by changes, and  
-    * the build does not fail on Travis — **NOTE**: Travis does not build pull requests from forked repositories as a [security measure](https://docs.travis-ci.com/user/pull-requests#Security-Restrictions-when-testing-Pull-Requests). Therefore, test changes locally and/or use your own continuous integration solution, then await confirmation your code has passed testing on https://travis-ci.org/systemaccounting/mxfactorial.  
+    * the build does not fail on Travis — **NOTE**: Travis does not build pull requests from forked repositories as a [security measure](https://docs.travis-ci.com/user/pull-requests#Security-Restrictions-when-testing-Pull-Requests). Therefore, test changes locally and/or use your own continuous integration solution, then await confirmation your code has passed testing on https://travis-ci.org/systemaccounting/mxfactorial  
 12. Now, continue to [sync your fork](https://help.github.com/articles/syncing-a-fork/) to stay current with the project  
+
+***
+
+**Production URLs**  
+All services have `systemaccounting` at the project's base to match a `[BASE_URL]/systemaccounting/[RESOURCE]` URI pattern.  
+Since ***[Mx!](http://www.systemaccounting.org/math_identity)*** identifies the application of a 'system-clock' as a data science solution for physics, `mxfactorial.org` will eventually be extended to service other variables.
+
+**Base**: http://mxfactorial.org *(currently redirects to web client URL; SSL yet to be added)*  
+
+**Web client**: http://mxfactorial.org/systemaccounting  
+https://mxfactorial.appspot.com/systemaccounting *(ssl)*  
+
+**API**: http://api.mxfactorial.org/systemaccounting  
+https://api.mxfactorial.appspot.com/systemaccounting *(ssl; [yet to be added](https://cloud.google.com/appengine/docs/flexible/nodejs/how-requests-are-routed))*   
