@@ -9,8 +9,9 @@
 7. Per the relevant npm script in the project's package.json, launch a development web server to auto-refresh the browser after saving changes:  
     * IF using **local** IDE: `npm run dev`  
     * ELSE using **cloud** IDE: `npm run webdev`  
-      (webpack-dev-server requires a [manual fix on cloud9](https://community.c9.io/t/mixed-content-with-webpack-dev-server/3053/4))  
-8. Add code changes, tests included  
+      * webpack-dev-server requires a [manual fix on cloud9](https://community.c9.io/t/mixed-content-with-webpack-dev-server/3053/4)  
+      * define ports according to [list of available ports](https://docs.c9.io/docs/run-an-application)  
+8. Add code changes, tests included — **NOTE**: When webpack-dev-server's [Automatic Refresh](https://webpack.github.io/docs/webpack-dev-server.html#automatic-refresh) is NOT used during development, execute the `webpack` command to produce a new build/bundle.js before testing changes      
 9. Post any questions or comments in <https://gitter.im/systemaccounting/mxfactorial>  
 10. [Create pull request](https://help.github.com/articles/using-pull-requests/) on GitHub  
     * **REMINDER**: Restore `mxfactorial` as the value for the `GCLOUD_PROJECT` variable in the project's /config.js before submitting your pull request  
