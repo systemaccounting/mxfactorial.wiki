@@ -1,4 +1,4 @@
-**If your work is strictly UI related, and does not involve server-side application and/or Datastore changes, skip steps 1, 2, 3, 6, 7, & the 'REMINDER' on 11.**  
+**If your work is strictly UI related, and does not involve server-side application and/or Datastore changes, skip through to steps 4-5, 9-11, & 13-15.**  
 
 1. Download & install the [Google Cloud SDK](https://cloud.google.com/sdk/docs/)   
 2. Execute the `gcloud auth login` command in Terminal to complete the Google Cloud Platform web-based authorization  
@@ -6,21 +6,27 @@
 4. [Fork](https://help.github.com/articles/fork-a-repo/) the mxfactorial project on GitHub  
 5. `npm install`  
 6. Edit the GCLOUD_PROJECT variable in the project's [/config.js](https://github.com/systemaccounting/mxfactorial/blob/master/config.js) with your own Google Cloud Platform project ID to integrate with the Datastore  
-7. Start a [Datastore Emulator](https://cloud.google.com/datastore/docs/tools/datastore-emulator) per the [gcloud Development Workflow](https://cloud.google.com/datastore/docs/tools/) document to test Datastore changes locally  
-8. Per the relevant npm script in the project's package.json, launch a development web server to auto-refresh the browser after saving changes:  
+7. `npm run local-ds` to start a [Datastore Emulator](https://cloud.google.com/datastore/docs/tools/datastore-emulator) locally per the [gcloud Development Workflow](https://cloud.google.com/datastore/docs/tools/)  
+    * **NOTE I:** IF the `You need the [gcd-emulator] component to use the Google Cloud 
+Datastore emulator.` error message is received, [identify](https://cloud.google.com/sdk/docs/managing-components#listing_components) and [install](https://cloud.google.com/sdk/docs/managing-components#installing_components) the missing components  
+    * **NOTE II:** IF the `ERROR: (gcloud.beta.emulators.datastore.env-init) The component manager is disabled for this installation` message is received, i) [install the Google Cloud SDK independently](http://stackoverflow.com/questions/28130637/gcloud-component-update-fails) of the operating system's package manager as advised by [Issue 336](https://code.google.com/p/google-cloud-sdk/issues/detail?id=336), ii) `sudo apt-get remove gcloud` to uninstall & avoid conflict with a competing gcloud installation, then iii) `gcloud components install cloud-datastore-emulator` along with [any other](https://cloud.google.com/sdk/docs/managing-components#installing_components) necessary components  
+8. COMPLETE THIS STEP ONLY IF it's the first time starting Datastore Emulator (skip otherwise): `npm run create-local-ds`  
+    * **NOTE:** IF the Datastore Emulator's `env-init` is executed before it's started, the following error will be encountered per [Issue 212](https://code.google.com/p/google-cloud-sdk/issues/detail?id=212): `ERROR: (gcloud.beta.emulators.datastore.env-init) Unable to find env.yaml in the data_dir [/home/ubuntu/.config/gcloud/emulators/datastore]. Please ensure you have started the appropriate emulator.`  
+9. Per the relevant npm script in the project's package.json, launch a development web server to auto-refresh the browser after saving changes:  
     * IF using **local** IDE: `npm run dev`  
     * ELSE using **cloud** IDE: `npm run webdev`  
       * webpack-dev-server requires a [manual fix on cloud9](https://community.c9.io/t/mixed-content-with-webpack-dev-server/3053/4)  
       * define ports according to [list of available ports](https://docs.c9.io/docs/run-an-application)  
-9. Add code changes, tests included — **NOTE**: When webpack-dev-server's [Automatic Refresh](https://webpack.github.io/docs/webpack-dev-server.html#automatic-refresh) is NOT used during development, execute the `webpack` command to produce a new build/bundle.js before testing changes      
-10. Post any questions or comments in <https://gitter.im/systemaccounting/mxfactorial>  
-11. [Create pull request](https://help.github.com/articles/using-pull-requests/) on GitHub  
-    * **REMINDER**: Restore `mxfactorial` as the value for the `GCLOUD_PROJECT` variable in the project's /config.js before submitting your pull request  
-12. Code changes are recognized as 'delivered' upon fulfillment of the following criteria: 
+10. Add code changes, tests included  
+    * **NOTE:** When webpack-dev-server's [Automatic Refresh](https://webpack.github.io/docs/webpack-dev-server.html#automatic-refresh) is NOT used during development, `npm run build` to produce a new build/bundle.js via webpack before testing changes      
+11. Post any questions or comments in <https://gitter.im/systemaccounting/mxfactorial>  
+12. After changes are complete, restore `mxfactorial` as the value for the `GCLOUD_PROJECT` variable in the project's /config.js  
+13. [Create pull request](https://help.github.com/articles/using-pull-requests/) on GitHub  
+14. Code changes are recognized as 'delivered' upon fulfillment of the following criteria: 
     * the new feature functions as expected,  
     * zero other features were broken by changes, and  
     * the build does not fail on Travis — **NOTE**: Travis does not build pull requests from forked repositories as a [security measure](https://docs.travis-ci.com/user/pull-requests#Security-Restrictions-when-testing-Pull-Requests). Therefore, test changes locally and/or use your own continuous integration solution, then await confirmation your code has passed testing on https://travis-ci.org/systemaccounting/mxfactorial  
-13. Now, continue to [sync your fork](https://help.github.com/articles/syncing-a-fork/) to stay current with the project  
+15. Now, continue to [sync your fork](https://help.github.com/articles/syncing-a-fork/) to stay current with the project  
 
 ***
 
