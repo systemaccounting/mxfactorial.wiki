@@ -22,7 +22,7 @@ Datastore emulator.` error message is received, [identify](https://cloud.google.
 11. Post any questions or comments in <https://gitter.im/systemaccounting/mxfactorial>  
 12. Test final changes with a node web server:  
     * `npm run build`, then  
-    * `npm run local-ds (SKIP IF CHANGES ARE UI ONLY), then  
+    * `npm run local-ds` (SKIP IF CHANGES ARE UI ONLY), then  
     * `npm run set-local-ds-env` (SKIP IF CHANGES ARE UI ONLY), then  
     * `npm start`  
 13. After changes are complete, restore `mxfactorial` as the value for the `GCLOUD_PROJECT` variable in the project's /config.js  
