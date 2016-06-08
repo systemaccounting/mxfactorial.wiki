@@ -5,7 +5,7 @@
 3. Obtain your own project ID on the Google Cloud Platform by completing both the ***Before you begin*** checklist and the ***Download and run the app*** section of the [Using NoSQL with Node.js](https://cloud.google.com/nodejs/getting-started/using-cloud-datastore) page (see [wiki](https://github.com/systemaccounting/mxfactorial/wiki) for more documentation on Datastore)  
 4. [Fork](https://help.github.com/articles/fork-a-repo/) the mxfactorial project on GitHub  
 5. `npm install`  
-6. Edit the GCLOUD_PROJECT variable in the project's [/config.js](https://github.com/systemaccounting/mxfactorial/blob/master/config.js) with your own Google Cloud Platform project ID to integrate with the Datastore  
+6. Edit the GCLOUD_PROJECT variable in the project's [/config.js](https://github.com/systemaccounting/mxfactorial/blob/master/config.js) with your own Google Cloud Platform project ID to access the Datastore API  
 7. `npm run local-ds` to start a local [Datastore Emulator](https://cloud.google.com/datastore/docs/tools/datastore-emulator) per the [gcloud Development Workflow](https://cloud.google.com/datastore/docs/tools/)  
     * **TROUBLESHOOTING TIP 1:** IF the `You need the [gcd-emulator] component to use the Google Cloud 
 Datastore emulator.` error message is received, [identify](https://cloud.google.com/sdk/docs/managing-components#listing_components) and [install](https://cloud.google.com/sdk/docs/managing-components#installing_components) the missing components  
