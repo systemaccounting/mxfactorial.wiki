@@ -1,4 +1,4 @@
-**If your work is strictly UI related, and does not involve server-side application and/or Datastore changes, skip through to steps 4-5, 9-11, & 13-15.**  
+**If your work is strictly UI related, and does not involve server-side application and/or Datastore changes, skip through to steps 4-5, 9-12, & 14-16.**  
 
 1. Download & install the [Google Cloud SDK](https://cloud.google.com/sdk/docs/)   
 2. Execute the `gcloud auth login` command in Terminal to complete the Google Cloud Platform web-based authorization  
@@ -20,15 +20,22 @@ Datastore emulator.` error message is received, [identify](https://cloud.google.
 10. Add code changes, tests included  
     * **REMINDER:** When webpack-dev-server's [Automatic Refresh](https://webpack.github.io/docs/webpack-dev-server.html#automatic-refresh) is NOT used during development, `npm run build` to produce a new build/bundle.js via webpack before testing changes      
 11. Post any questions or comments in <https://gitter.im/systemaccounting/mxfactorial>  
-12. After changes are complete, restore `mxfactorial` as the value for the `GCLOUD_PROJECT` variable in the project's /config.js  
-13. [Create pull request](https://help.github.com/articles/using-pull-requests/) on GitHub  
-14. Code changes are recognized as 'delivered' upon fulfillment of the following criteria: 
+12. Test final changes with a node web server:  
+    * `npm run build`, then  
+    * `npm run local-ds (SKIP IF CHANGES ARE UI ONLY), then  
+    * `npm run set-local-ds-env` (SKIP IF CHANGES ARE UI ONLY), then  
+    * `npm start`  
+13. After changes are complete, restore `mxfactorial` as the value for the `GCLOUD_PROJECT` variable in the project's /config.js  
+14. [Create pull request](https://help.github.com/articles/using-pull-requests/) on GitHub  
+15. Code changes are recognized as 'delivered' upon fulfillment of the following criteria: 
     * the new feature functions as expected,  
     * zero other features were broken by changes, and  
     * the build does not fail on Travis — **NOTE**: Travis does not build pull requests from forked repositories as a [security measure](https://docs.travis-ci.com/user/pull-requests#Security-Restrictions-when-testing-Pull-Requests). Therefore, test changes locally and/or use your own continuous integration solution, then await confirmation your code has passed testing on https://travis-ci.org/systemaccounting/mxfactorial  
-15. Now, continue to [sync your fork](https://help.github.com/articles/syncing-a-fork/) to stay current with the project  
+16. Now, continue to [sync your fork](https://help.github.com/articles/syncing-a-fork/) to stay current with the project  
 
 ***
+
+The mxfactorial application is primarily a set of public endpoints with separate web servers for the web client & API. The web client's purpose is to offer an initial gateway for users while serving as an example for how developers may use the endpoints. Eventually, the web client will be separated into its own project as mxfactorial is not concerned with which third-party client is adopted by users (GUI is a separate concern).  
 
 **Production URLs**  
 All services have `systemaccounting` at the project's base to match a `[BASE_URL]/systemaccounting/[RESOURCE]` URI pattern.  
