@@ -18,7 +18,7 @@ Datastore emulator.` error message is received, [identify](https://cloud.google.
       * webpack-dev-server requires a [manual fix on cloud9](https://community.c9.io/t/mixed-content-with-webpack-dev-server/3053/4)  
       * define ports according to [list of available ports](https://docs.c9.io/docs/run-an-application)  
 10. Add code changes, tests included  
-    * **REMINDER:** When webpack-dev-server's [Automatic Refresh](https://webpack.github.io/docs/webpack-dev-server.html#automatic-refresh) is NOT used during development, `npm run build` to produce a new build/bundle.js via webpack before testing changes      
+    * **REMINDER:** When webpack-dev-server's [Automatic Refresh](https://webpack.github.io/docs/webpack-dev-server.html#automatic-refresh) is NOT used during development, `npm run build` to produce a new build/bundle.js via webpack before running the application and testing changes      
 11. Post any questions or comments in <https://gitter.im/systemaccounting/mxfactorial>  
 12. Test final changes with a node web server:  
     * `npm run build`, then  
