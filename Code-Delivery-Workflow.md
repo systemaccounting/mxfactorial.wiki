@@ -34,10 +34,12 @@ Datastore emulator.` error message is received, [identify](https://cloud.google.
 All services have `systemaccounting` at the project's base to match a `[BASE_URL]/systemaccounting/[RESOURCE]` URI pattern.  
 Since ***[Mx!](http://www.systemaccounting.org/math_identity)*** identifies the application of a 'system-clock' as a data science solution for physics, `mxfactorial.org` will eventually be extended to service other variables.
 
-**Base**: http://mxfactorial.org *(currently redirects to web client URL; SSL yet to be added)*  
+**Current web client & API**: https://mxfactorial.appspot.com/
 
-**Web client**: http://mxfactorial.org/systemaccounting  
+**Future Base URL**: http://mxfactorial.org *(currently redirects to web client URL; SSL yet to be added)*  
+
+**Future Web client**: http://mxfactorial.org/systemaccounting  
 https://mxfactorial.appspot.com/systemaccounting *(ssl)*  
 
-**API**: http://api.mxfactorial.org/systemaccounting  
+**Future API**: http://api.mxfactorial.org/systemaccounting  
 https://api.mxfactorial.appspot.com/systemaccounting *(ssl; [yet to be added](https://cloud.google.com/appengine/docs/flexible/nodejs/how-requests-are-routed))*   
