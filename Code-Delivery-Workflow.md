@@ -1,11 +1,11 @@
 **If your work is strictly UI related, and does not involve server-side application and/or Datastore changes, skip through to steps 4-5, 9-12, & 14-17.**  
 
 1. Download & install the [Google Cloud SDK](https://cloud.google.com/sdk/docs/)   
-2. Execute the `gcloud auth login` command in Terminal to complete the Google Cloud Platform web-based authorization  
-3. Obtain your own project ID on the Google Cloud Platform by completing both the ***Before you begin*** checklist and the ***Download and run the app*** section of the [Using NoSQL with Node.js](https://cloud.google.com/nodejs/getting-started/using-cloud-datastore) page (see [wiki](https://github.com/systemaccounting/mxfactorial/wiki) for more documentation on Datastore)  
+2. Execute the `gcloud auth login` command in Terminal to complete the Google Cloud Platform web-based authorization with your own Google account  
+3. To access the Cloud Datastore API, obtain your own project ID on the Google Cloud Platform by completing both the ***Before you begin*** checklist and the ***Download and run the app*** section of the [Using NoSQL with Node.js](https://cloud.google.com/nodejs/getting-started/using-cloud-datastore) page (see [wiki](https://github.com/systemaccounting/mxfactorial/wiki) for more documentation on Datastore)  
 4. [Fork](https://help.github.com/articles/fork-a-repo/) the mxfactorial project on GitHub  
 5. `npm install`  
-6. Edit the GCLOUD_PROJECT variable in the project's [/config.js](https://github.com/systemaccounting/mxfactorial/blob/master/config.js) with your own Google Cloud Platform project ID to access the Datastore API  
+6. Edit the `GCLOUD_PROJECT` variable in the project's [/config.js](https://github.com/systemaccounting/mxfactorial/blob/master/config.js) with your new Google Cloud Platform project ID to integrate your fork with the Cloud Datastore API  
 7. `npm run local-ds` to start a local [Datastore Emulator](https://cloud.google.com/datastore/docs/tools/datastore-emulator) per the [gcloud Development Workflow](https://cloud.google.com/datastore/docs/tools/)  
     * **TROUBLESHOOTING TIP 1:** IF the `You need the [gcd-emulator] component to use the Google Cloud 
 Datastore emulator.` error message is received, [identify](https://cloud.google.com/sdk/docs/managing-components#listing_components) and [install](https://cloud.google.com/sdk/docs/managing-components#installing_components) the missing components  
