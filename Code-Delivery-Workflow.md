@@ -39,15 +39,15 @@ Datastore emulator.` error message is received, [identify](https://cloud.google.
 The mxfactorial application is primarily a set of public endpoints with separate web servers for the web client & API. The web client's purpose is to offer an initial gateway for users while serving as an example for how developers may use the endpoints. Eventually, the web client will be separated into its own project as mxfactorial is not concerned with which third-party client is adopted by users (GUI is a separate concern).  
 
 **Production URLs**  
-All services have `systemaccounting` at the project's base to match a `[BASE_URL]/systemaccounting/[RESOURCE]` URI pattern.  
+All services will have `systemaccounting` at the project's base to match a `[BASE_URL]/systemaccounting/[RESOURCE]` URI pattern.  
 Since ***[Mx!](http://www.systemaccounting.org/math_identity)*** identifies the application of a 'system-clock' as a data science solution for physics, `mxfactorial.org` will eventually be extended to service other variables.
 
 **Current web client & API**: https://mxfactorial.appspot.com/
 
 **Future Base URL**: http://mxfactorial.org *(currently redirects to web client URL; SSL yet to be added)*  
 
-**Future Web client**: http://mxfactorial.org/systemaccounting **(NOT YET ACTIVE)**  
-https://mxfactorial.appspot.com/systemaccounting *(ssl)* **(NOT YET ACTIVE)**  
+**Future Web client (NOT YET ACTIVE)**: http://mxfactorial.org/systemaccounting  
+https://mxfactorial.appspot.com/systemaccounting *(ssl)*  
 
-**Future API**: http://api.mxfactorial.org/systemaccounting **(NOT YET ACTIVE)**  
-https://api.mxfactorial.appspot.com/systemaccounting *(ssl; [yet to be added](https://cloud.google.com/appengine/docs/flexible/nodejs/how-requests-are-routed))* **(NOT YET ACTIVE)**  
+**Future API (NOT YET ACTIVE)**: http://api.mxfactorial.org/systemaccounting  
+https://api.mxfactorial.appspot.com/systemaccounting *(ssl; [yet to be added](https://cloud.google.com/appengine/docs/flexible/nodejs/how-requests-are-routed))*  
