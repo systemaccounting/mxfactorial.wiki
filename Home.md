@@ -6,3 +6,4 @@
 [Using the gcloud Tool to Test Applications and Manage Indexes](https://cloud.google.com/datastore/docs/tools/)  
 [Testing Datastore locally with the Datastore Emulator](https://cloud.google.com/datastore/docs/tools/datastore-emulator)  
 [Datastore Indexes](https://cloud.google.com/datastore/docs/concepts/indexes)  
+[How Requests are Routed](https://cloud.google.com/appengine/docs/flexible/nodejs/how-requests-are-routed)  
