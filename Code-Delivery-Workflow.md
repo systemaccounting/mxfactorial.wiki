@@ -46,8 +46,8 @@ Since ***[Mx!](http://www.systemaccounting.org/math_identity)*** identifies the 
 
 **Future Base URL**: http://mxfactorial.org *(currently redirects to web client URL; SSL yet to be added)*  
 
-**Future Web client**: http://mxfactorial.org/systemaccounting  
-https://mxfactorial.appspot.com/systemaccounting *(ssl)*  
+**Future Web client**: http://mxfactorial.org/systemaccounting **(NOT YET ACTIVE)**  
+https://mxfactorial.appspot.com/systemaccounting *(ssl)* **(NOT YET ACTIVE)**  
 
-**Future API**: http://api.mxfactorial.org/systemaccounting  
-https://api.mxfactorial.appspot.com/systemaccounting *(ssl; [yet to be added](https://cloud.google.com/appengine/docs/flexible/nodejs/how-requests-are-routed))*   
+**Future API**: http://api.mxfactorial.org/systemaccounting **(NOT YET ACTIVE)**  
+https://api.mxfactorial.appspot.com/systemaccounting *(ssl; [yet to be added](https://cloud.google.com/appengine/docs/flexible/nodejs/how-requests-are-routed))* **(NOT YET ACTIVE)**  
