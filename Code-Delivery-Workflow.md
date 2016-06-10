@@ -2,7 +2,7 @@
 
 1. Download & install the [Google Cloud SDK](https://cloud.google.com/sdk/docs/)   
 2. Execute the `gcloud auth login` command in Terminal to complete the Google Cloud Platform web-based authorization with your own Google account  
-3. To access the Cloud Datastore API, obtain your own project ID on the Google Cloud Platform by completing both the ***Before you begin*** checklist and the ***Download and run the app*** section of the [Using NoSQL with Node.js](https://cloud.google.com/nodejs/getting-started/using-cloud-datastore) page (see [wiki](https://github.com/systemaccounting/mxfactorial/wiki) for more documentation on Datastore)  
+3. To access the Cloud Datastore API, obtain your own project ID on the Google Cloud Platform by completing the brief [Using Cloud Datastore with Node.js](https://cloud.google.com/nodejs/getting-started/using-cloud-datastore) tutorial on how to configure, install, run, and deploy a Datastore-integrated application (see [wiki](https://github.com/systemaccounting/mxfactorial/wiki) for more documentation on Datastore)  
 4. [Fork](https://help.github.com/articles/fork-a-repo/) the mxfactorial project on GitHub  
 5. `npm install`  
 6. Edit the `GCLOUD_PROJECT` variable in the project's [/config.js](https://github.com/systemaccounting/mxfactorial/blob/master/config.js) with your new Google Cloud Platform project ID to integrate your fork with the Cloud Datastore API  
