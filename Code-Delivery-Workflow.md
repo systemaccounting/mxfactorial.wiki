@@ -14,6 +14,7 @@
 8. Add code changes, tests included  
     * **REMINDER:** When webpack-dev-server's [Automatic Refresh](https://webpack.github.io/docs/webpack-dev-server.html#automatic-refresh) is NOT used during development, `npm run build` to produce a new build/bundle.js via webpack before running the application and testing changes      
 9. Post any questions or comments in <https://gitter.im/systemaccounting/mxfactorial>  
+    * **NOTE:** Gitter email notifications may be restricted to @mentions under *'Room settings'*  
 10. Test final changes with a node web server:  
     * `npm run build`, then  
     * `npm start`  
