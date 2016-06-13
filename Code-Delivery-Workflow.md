@@ -5,7 +5,7 @@
 3. To access the Cloud Datastore API, obtain your own project ID on the Google Cloud Platform by completing the brief [Using Cloud Datastore with Node.js](https://cloud.google.com/nodejs/getting-started/using-cloud-datastore) tutorial on how to configure, install, run, and deploy a Datastore-integrated application (see [wiki](https://github.com/systemaccounting/mxfactorial/wiki) for more documentation on Datastore)  
 4. [Fork](https://help.github.com/articles/fork-a-repo/) the mxfactorial project on GitHub  
 5. `npm install`  
-6. Edit the `GCLOUD_PROJECT` variable in the project's [/config.js](https://github.com/systemaccounting/mxfactorial/blob/master/config.js) with your new Google Cloud Platform project ID to integrate your fork with the Cloud Datastore API  
+6. Edit the `GCLOUD_PROJECT` variable in the project's [/config.js](https://github.com/systemaccounting/mxfactorial/blob/master/config.js) with your own Google Cloud Platform project ID to integrate your fork with the Cloud Datastore API  
 7. Per the relevant npm script in the project's package.json, launch a development web server to auto-refresh the browser after saving changes:  
     * IF using **local** IDE: `npm run dev`  
     * ELSE using **cloud** IDE: `npm run webdev`  
