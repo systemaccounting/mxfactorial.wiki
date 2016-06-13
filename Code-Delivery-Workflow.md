@@ -1,4 +1,4 @@
-**If your work is strictly UI related, and does not involve server-side application and/or Datastore changes, skip through to steps 4-5, 7-10, 13-16.**  
+**If your work is strictly UI related, and does not involve server-side application and/or Datastore changes, skip through to steps 4-5, 7-11, 14-17.**  
 
 1. Download & install the [Google Cloud SDK](https://cloud.google.com/sdk/docs/)   
 2. Execute the `gcloud auth login` command in Terminal to complete the Google Cloud Platform web-based authorization with your own Google account  
@@ -18,15 +18,16 @@
 10. Test final changes with a node web server:  
     * `npm run build`, then  
     * `npm start`  
-11. Confirm [entities](https://cloud.google.com/datastore/docs/concepts/overview#comparison_with_traditional_databases) persist as expected in your Google Cloud Platform [Datastore Console](https://console.cloud.google.com/datastore)  
-12. After changes are complete, restore `mxfactorial` as the value for the `GCLOUD_PROJECT` variable in the project's /config.js  
-13. [Create pull request](https://help.github.com/articles/using-pull-requests/) on GitHub  
-14. Code changes are recognized as 'delivered' upon fulfillment of the following criteria: 
+11. Produce zero failures with `npm test`  
+12. Confirm [entities](https://cloud.google.com/datastore/docs/concepts/overview#comparison_with_traditional_databases) persist as expected in your Google Cloud Platform [Datastore Console](https://console.cloud.google.com/datastore)  
+13. After changes are complete, restore `mxfactorial` as the value for the `GCLOUD_PROJECT` variable in the project's /config.js  
+14. [Create pull request](https://help.github.com/articles/using-pull-requests/) on GitHub  
+15. Code changes are recognized as 'delivered' upon fulfillment of the following criteria: 
     * the new feature functions as expected,  
     * zero other features were broken by changes, and  
     * the build does not fail on Travis — **NOTE**: Travis does not build pull requests from forked repositories as a [security measure](https://docs.travis-ci.com/user/pull-requests#Security-Restrictions-when-testing-Pull-Requests). Therefore, test changes locally and/or use your own continuous integration solution, then await confirmation your code has passed testing on https://travis-ci.org/systemaccounting/mxfactorial  
-15. [Follow](https://github.com/systemaccounting/mxfactorial/subscription) the project  
-16. Now, continue to [sync your fork](https://help.github.com/articles/syncing-a-fork/) to stay current with the project  
+16. [Follow](https://github.com/systemaccounting/mxfactorial/subscription) the project  
+17. Now, continue to [sync your fork](https://help.github.com/articles/syncing-a-fork/) to stay current with the project  
 
 ***
 
