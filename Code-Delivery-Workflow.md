@@ -1,27 +1,27 @@
-**If your work is strictly UI related, and does not involve server-side application and/or Datastore changes, skip through to steps 4-5, 7-11, 14-17.**  
+**If your work is strictly UI related, and does not involve server-side application and/or Datastore changes, skip through to steps 4-6, 8-12, 15-17.**  
 
 1. Download & install the [Google Cloud SDK](https://cloud.google.com/sdk/docs/)   
 2. Execute the `gcloud auth login` command in Terminal to complete the Google Cloud Platform web-based authorization with your own Google account  
 3. To access the Cloud Datastore API, obtain your own project ID on the Google Cloud Platform by completing the brief [Using Cloud Datastore with Node.js](https://cloud.google.com/nodejs/getting-started/using-cloud-datastore) tutorial on how to configure, install, run, and deploy a Datastore-integrated application (see [wiki](https://github.com/systemaccounting/mxfactorial/wiki) for more documentation on Datastore)  
-4. [Fork](https://help.github.com/articles/fork-a-repo/) the mxfactorial project on GitHub  
-5. `npm install`  
-6. Edit the `GCLOUD_PROJECT` variable in the project's [/config.js](https://github.com/systemaccounting/mxfactorial/blob/master/config.js) with your own Google Cloud Platform project ID to integrate your fork with the Cloud Datastore API  
-7. Per the relevant npm script in the project's package.json, launch a development web server to auto-refresh the browser after saving changes:  
+4. [Fork](https://help.github.com/articles/fork-a-repo/) the mxfactorial project on Github  
+5. [Create pull request](https://help.github.com/articles/using-pull-requests/)  
+6. `npm install`  
+7. Edit the `GCLOUD_PROJECT` variable in the project's [/config.js](https://github.com/systemaccounting/mxfactorial/blob/master/config.js) with your own Google Cloud Platform project ID to integrate your fork with the Cloud Datastore API  
+8. Per the relevant npm script in the project's package.json, launch a development web server to auto-refresh the browser after saving changes:  
     * IF using **local** IDE: `npm run dev`  
     * ELSE using **cloud** IDE: `npm run webdev`  
       * webpack-dev-server requires a [manual fix on cloud9](https://community.c9.io/t/mixed-content-with-webpack-dev-server/3053/4)  
       * define ports according to [list of available ports](https://docs.c9.io/docs/run-an-application)  
-8. Add code changes, tests included  
+9. Add code changes, tests included  
     * **REMINDER:** When webpack-dev-server's [Automatic Refresh](https://webpack.github.io/docs/webpack-dev-server.html#automatic-refresh) is NOT used during development, `npm run build` to produce a new build/bundle.js via webpack before running the application and testing changes      
-9. Post any questions or comments in <https://gitter.im/systemaccounting/mxfactorial>  
+10. Post any questions or comments in <https://gitter.im/systemaccounting/mxfactorial>  
     * **NOTE:** Gitter email notifications may be restricted to @mentions under *'Room settings'*  
-10. Test final changes with a node web server:  
+11. Test final changes with a node web server:  
     * `npm run build`, then  
     * `npm start`  
-11. Produce zero failures with `npm test`  
-12. Confirm [entities](https://cloud.google.com/datastore/docs/concepts/overview#comparison_with_traditional_databases) persist as expected in your Google Cloud Platform [Datastore Console](https://console.cloud.google.com/datastore)  
-13. After changes are complete, restore `mxfactorial` as the value for the `GCLOUD_PROJECT` variable in the project's /config.js  
-14. [Create pull request](https://help.github.com/articles/using-pull-requests/) on GitHub  
+12. Produce zero failures with `npm test`  
+13. Confirm [entities](https://cloud.google.com/datastore/docs/concepts/overview#comparison_with_traditional_databases) persist as expected in your Google Cloud Platform [Datastore Console](https://console.cloud.google.com/datastore)  
+14. After changes are complete, restore `mxfactorial` as the value for the `GCLOUD_PROJECT` variable in the project's /config.js  
 15. Code changes are recognized as 'delivered' upon fulfillment of the following criteria: 
     * the new feature functions as expected,  
     * zero other features were broken by changes, and  
