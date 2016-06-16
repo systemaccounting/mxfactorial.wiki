@@ -1,5 +1,7 @@
-[Code Delivery Workflow](https://github.com/systemaccounting/mxfactorial/wiki/Code-Delivery-Workflow)  
 
+**[Code Delivery Workflow](https://github.com/systemaccounting/mxfactorial/wiki/Code-Delivery-Workflow)**  
+---  
+**Documentation**  
 [The Node.js Runtime](https://cloud.google.com/appengine/docs/flexible/nodejs/runtime)  
 [Google Cloud Datastore Overview](https://cloud.google.com/datastore/docs/concepts/overview)  
 [Using NoSQL with Node.js](https://cloud.google.com/nodejs/getting-started/using-cloud-datastore)  
@@ -8,3 +10,7 @@
 [Testing Datastore locally with the Datastore Emulator](https://cloud.google.com/datastore/docs/tools/datastore-emulator)  
 [Datastore Indexes](https://cloud.google.com/datastore/docs/concepts/indexes)  
 [How Requests are Routed](https://cloud.google.com/appengine/docs/flexible/nodejs/how-requests-are-routed)  
+
+--- 
+**Tools**  
+[Datastore Console](https://console.cloud.google.com/datastore)  
