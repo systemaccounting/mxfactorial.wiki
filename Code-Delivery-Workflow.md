@@ -23,7 +23,7 @@
 13. Produce **zero failures** with `npm test`  
 14. Confirm [entities](https://cloud.google.com/datastore/docs/concepts/overview#comparison_with_traditional_databases) persist as expected in your Google Cloud Platform [Datastore Console](https://console.cloud.google.com/datastore)  
 15. After changes are complete, restore `mxfactorial` as the value for the `GCLOUD_PROJECT` variable in the project's /config.js and `https://mxfactorial.appspot.com/systemaccounting` as the value for the `BASE_URL` constant in /app/constants/index.js    
-16. Label your pull request with the "ready: request testing" label  
+16. Add a "ready for testing" comment to your pull request  
 17. Code changes are recognized as 'delivered' upon fulfillment of the following criteria: 
     * the new feature functions as expected,  
     * zero other features were broken by changes, and  
