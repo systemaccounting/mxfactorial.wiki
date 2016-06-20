@@ -9,7 +9,7 @@
 9. `npm start` to start a node server  
 10. Test changes added in pull request  
 11. Update pull request with test results in a comment  
- * If there are any results where observed ≠ expected, copy+paste+edit the Failure Report Template in the comment  
+ * If there are any results where observed ≠ expected, copy+paste+edit the [Failure Report Template](https://github.com/systemaccounting/mxfactorial/wiki/Failure-Report-Template) in the comment  
 12. `git clean -df` to remove untracked files from git  
 13. `git checkout -- .` to remove unstaged changes from git  
 14. `git checkout master` to switch back to master branch  
