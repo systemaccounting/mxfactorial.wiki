@@ -1,5 +1,5 @@
 1. Identify the intended [pull request](https://github.com/systemaccounting/mxfactorial/pulls) ID  
-2. Open Terminal and execute the `git fetch origin pull/ID/head:BRANCH` to create a branch locally from the pull request (replacing 'ID' with pull request ID, and 'BRANCH' with whatever name you wish to issue the local branch you're creating, e.g. 'git fetch origin pull/22/head:homescreen-ui')   
+2. Open Terminal and execute the `git fetch origin pull/ID/head:BRANCH` to create a branch locally from the pull request (replacing 'ID' with pull request ID, and 'BRANCH' with whatever name you wish to issue the local branch you're creating, e.g. `git fetch origin pull/22/head:homescreen-ui`)   
 3. Switch to the new branch created with the `git checkout BRANCH` command, e.g. `git checkout homescreen-ui`  
 4. `npm install` to install any new npm packages contained in the pull request  
 5. `npm run build` to produce a new build/bundle.js with the new changes  
