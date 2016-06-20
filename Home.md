@@ -1,6 +1,6 @@
 **Workflows**  
 [Code Delivery](https://github.com/systemaccounting/mxfactorial/wiki/Code-Delivery-Workflow)  
-[Pull Request Testing](https://github.com/systemaccounting/mxfactorial/wiki/Pull-Request-Testing-Workflow)  
+[Pull Request Testing](https://github.com/systemaccounting/mxfactorial/wiki/Pull-Request-Testing-Workflow) with [Failure Report Template](https://github.com/systemaccounting/mxfactorial/wiki/Failure-Report-Template)    
 
 ---  
 **Documentation**  
