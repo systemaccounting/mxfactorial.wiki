@@ -8,7 +8,7 @@
     **Browser & version**: 
     
     **Steps to Reproduce**: 
-     1. ...   
+    1. ...   
     
     **Observed Result**: 
     
