@@ -1,4 +1,4 @@
-**If your work is strictly UI related, and does not involve server-side application and/or Datastore changes, skip through to steps 4-6, 9-13, 16-19.**  
+**If your work is strictly UI related, and does not involve server-side application and/or Datastore changes, skip through to steps 4-6, 9-14, 17-20.**  
 
 1. Download & install the [Google Cloud SDK](https://cloud.google.com/sdk/docs/)   
 2. Execute the `gcloud auth login` command in Terminal to complete the Google Cloud Platform web-based authorization with your own Google account  
@@ -21,15 +21,16 @@
     * `npm run build`, then  
     * `npm start`  
 13. Produce **zero failures** with `npm test`  
-14. Confirm [entities](https://cloud.google.com/datastore/docs/concepts/overview#comparison_with_traditional_databases) persist as expected in your Google Cloud Platform [Datastore Console](https://console.cloud.google.com/datastore)  
-15. After changes are complete, restore `mxfactorial` as the value for the `GCLOUD_PROJECT` variable in the project's /config.js and `https://mxfactorial.appspot.com/systemaccounting` as the value for the `BASE_URL` constant in /app/constants/index.js    
-16. Add a "ready for testing" comment to your pull request  
-17. Code changes are recognized as 'delivered' upon fulfillment of the following criteria: 
+14. Produce **zero failures** with `npm run lint` (no message will print if linting detects zero failures)  
+15. Confirm [entities](https://cloud.google.com/datastore/docs/concepts/overview#comparison_with_traditional_databases) persist as expected in your Google Cloud Platform [Datastore Console](https://console.cloud.google.com/datastore)  
+16. After changes are complete, restore `mxfactorial` as the value for the `GCLOUD_PROJECT` variable in the project's /config.js and `https://mxfactorial.appspot.com/systemaccounting` as the value for the `BASE_URL` constant in /app/constants/index.js    
+17. Add a "ready for testing" comment to your pull request  
+18. Code changes are recognized as 'delivered' upon fulfillment of the following criteria: 
     * the new feature functions as expected,  
     * zero other features were broken by changes, and  
     * the build does not fail on Travis — **NOTE**: Travis does not build pull requests from forked repositories as a [security measure](https://docs.travis-ci.com/user/pull-requests#Security-Restrictions-when-testing-Pull-Requests). Therefore, test changes locally and/or use your own continuous integration solution, then await confirmation your code has passed testing on https://travis-ci.org/systemaccounting/mxfactorial  
-18. [Follow](https://github.com/systemaccounting/mxfactorial/subscription) the project  
-19. Now, continue to [sync your fork](https://help.github.com/articles/syncing-a-fork/) to stay current with the project  
+19. [Follow](https://github.com/systemaccounting/mxfactorial/subscription) the project  
+20. Now, continue to [sync your fork](https://help.github.com/articles/syncing-a-fork/) to stay current with the project  
 
 ***
 
