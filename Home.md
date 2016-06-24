@@ -10,6 +10,7 @@
 [Getting started with Google Cloud Datastore API](https://cloud.google.com/datastore/docs/datastore-api-tutorial)  
 [Using the gcloud Tool to Test Applications and Manage Indexes](https://cloud.google.com/datastore/docs/tools/)  
 [Testing Datastore locally with the Datastore Emulator](https://cloud.google.com/datastore/docs/tools/datastore-emulator)  
+[Datastore Properties & Value Types](https://cloud.google.com/datastore/docs/concepts/entities#properties_and_value_types)  
 [Datastore Indexes](https://cloud.google.com/datastore/docs/concepts/indexes)  
 [How Requests are Routed](https://cloud.google.com/appengine/docs/flexible/nodejs/how-requests-are-routed)  
 
