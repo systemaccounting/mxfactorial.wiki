@@ -23,3 +23,4 @@ d. [Database Rules](https://firebase.google.com/docs/database/security/quickstar
 --- 
 **Tools**  
 [Datastore Console](https://console.cloud.google.com/datastore)  
+[Firebase Console](https://console.firebase.google.com/)  
