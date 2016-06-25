@@ -14,6 +14,12 @@
 [Datastore Indexes](https://cloud.google.com/datastore/docs/concepts/indexes)  
 [How Requests are Routed](https://cloud.google.com/appengine/docs/flexible/nodejs/how-requests-are-routed)  
 
+[Firebase](https://firebase.google.com/docs/server/setup)  
+a. [Structuring](https://firebase.google.com/docs/database/server/structure-data) data ([comprehensive](https://www.firebase.com/docs/web/guide/structuring-data.html))  
+b. [Saving](https://firebase.google.com/docs/database/server/save-data) & [retrieving](https://firebase.google.com/docs/database/server/retrieve-data) data in [Real Time Database](https://firebase.google.com/docs/database/) (see [comprehensive material](https://www.firebase.com/docs/web/guide/retrieving-data.html) for data retrieval)  
+c. [Firebase CLI Reference](https://firebase.google.com/docs/cli/)  
+d. [Database Rules](https://firebase.google.com/docs/database/security/quickstart)  
+
 --- 
 **Tools**  
 [Datastore Console](https://console.cloud.google.com/datastore)  
