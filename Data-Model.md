@@ -37,7 +37,7 @@ In a document-store, the following values are collected for storage with the fol
   ]
 }
 ```
-account_profile is an array because historical versions are persisted to avoid duplicating the data in transaction records (rather than including the account_profile properties transactions will reference the related account_profile object). In a column type storage solution such as the Datastore, the properties are separated into 2 separate [kinds](https://cloud.google.com/datastore/docs/concepts/entities#kinds_and_identifiers): account_auth & account_profile, where [entity groups](https://cloud.google.com/datastore/docs/concepts/entities#entity_groups) are formed by designating account_profile entities as [children](https://cloud.google.com/datastore/docs/concepts/entities#ancestor_paths) of account_auth (account & password) records.
+account_profile is an array because historical versions are persisted to avoid duplicating the data in transaction records (rather than including the account_profile properties, transactions will reference the related account_profile object). In a column type storage solution such as the Datastore, the properties are separated into 2 separate [kinds](https://cloud.google.com/datastore/docs/concepts/entities#kinds_and_identifiers): account_auth & account_profile, where [entity groups](https://cloud.google.com/datastore/docs/concepts/entities#entity_groups) are formed by designating account_profile entities as [children](https://cloud.google.com/datastore/docs/concepts/entities#ancestor_paths) of account_auth (account & password) records.
 
 ### POST /transact
 
