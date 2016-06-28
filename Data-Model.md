@@ -126,6 +126,7 @@ ii) the transactionDebitor object:
 where db_time is the server-generated timestamp produced when the debitor password-approves a transaction, and db_latlng is the debitor's [spatial coordinate](http://www.w3schools.com/html/html5_geolocation.asp), 
 
 iii) the transactionCreditor object:
+```
 {
   "db_time": "2016-06-27T23:54:24.389Z",
   "db_latlng": "40.7128,74.0059"
