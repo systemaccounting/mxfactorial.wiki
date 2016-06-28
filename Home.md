@@ -4,6 +4,9 @@
 
 ---  
 **Documentation**  
+
+[Data Model](https://github.com/systemaccounting/mxfactorial/wiki/Data-Model)  
+
 [The Node.js Runtime](https://cloud.google.com/appengine/docs/flexible/nodejs/runtime)  
 [Google Cloud Datastore Overview](https://cloud.google.com/datastore/docs/concepts/overview)  
 [Using NoSQL with Node.js](https://cloud.google.com/nodejs/getting-started/using-cloud-datastore)  
