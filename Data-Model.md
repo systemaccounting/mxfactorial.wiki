@@ -125,7 +125,7 @@ ii) the transactionDebitor object, numerically-keyed and containing a reference 
 ```
 where db_time is the server-generated timestamp produced when the debitor password-approves a transaction, and db_latlng is the debitor's [spatial coordinate](http://www.w3schools.com/html/html5_geolocation.asp), 
 
-iii) the transactionCreditor object, and numerically-keyed and containing a reference to the relevant transaction record:
+iii) the transactionCreditor object, also numerically-keyed and containing a reference to the relevant transaction record:
 ```
 {
   "db_time": "2016-06-27T23:54:24.389Z",
