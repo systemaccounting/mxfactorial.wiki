@@ -67,6 +67,13 @@ Without requiring immutability, however, a transaction has the following structu
          "unit_of_measurement": "loaf",
          "value": 5,
          "name": "Bread"
+        },{"db_account": "John",
+         "cr_account": "StateOfCalifornia",
+         "quantity": "1",
+         "units_measured": "1",
+         "unit_of_measurement": "tax",
+         "value": "0.72",
+         "name": "Sales Tax"
         }
     ]
 }
