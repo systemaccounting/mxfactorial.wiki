@@ -119,6 +119,7 @@ Answer: Account balances are computed by referencing the db_account & cr_account
 ii) the transactionDebitor object, numerically-keyed and containing a reference to the relevant transaction record:
 ```
 {
+  "transaction_ref": "",
   "db_time": "2016-06-27T23:54:24.389Z",
   "db_latlng": "40.7128,74.0059"
 }
@@ -128,8 +129,9 @@ where db_time is the server-generated timestamp produced when the debitor passwo
 iii) the transactionCreditor object, also numerically-keyed and containing a reference to the relevant transaction record:
 ```
 {
-  "db_time": "2016-06-27T23:54:24.389Z",
-  "db_latlng": "40.7128,74.0059"
+  "transaction_ref": "",
+  "cr_time": "2016-06-27T23:54:24.389Z",
+  "cr_latlng": "40.7128,74.0059"
 }
 ```
 where cr_time & cr_latlng serve the same purpose as db_time & db_latlng, but for the creditor. 
