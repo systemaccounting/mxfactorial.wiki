@@ -74,7 +74,7 @@ Without requiring immutability, however, a transaction has the following structu
 
 Enforcing immutability requires breaking a transaction into 3 separate objects.
 
-i) The transaction object:
+i) The transaction object, numerically-keyed:
 ```
 {
   "db_author": "John",
@@ -116,7 +116,7 @@ i) The transaction object:
 Common question: Why are account values repeated between author & account properties? 
 Answer: Account balances are computed by referencing the db_account & cr_account properties. Since recipients may vary across the cr_account properties of transaction_item entities (e.g. observe the StateOfCalifornia value for the 3rd object in the transaction_item array above), a separate pair of db_author & cr_author properties are necessary to identify the accounts responsible for *authorizing* their involvement in a transaction.
 
-ii) the transactionDebitor object:
+ii) the transactionDebitor object, numerically-keyed and containing a reference to the relevant transaction record:
 ```
 {
   "db_time": "2016-06-27T23:54:24.389Z",
@@ -125,7 +125,7 @@ ii) the transactionDebitor object:
 ```
 where db_time is the server-generated timestamp produced when the debitor password-approves a transaction, and db_latlng is the debitor's [spatial coordinate](http://www.w3schools.com/html/html5_geolocation.asp), 
 
-iii) the transactionCreditor object:
+iii) the transactionCreditor object, and numerically-keyed and containing a reference to the relevant transaction record:
 ```
 {
   "db_time": "2016-06-27T23:54:24.389Z",
