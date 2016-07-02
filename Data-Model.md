@@ -1,6 +1,6 @@
 ### POST /account
 
-In a document-store, the following values are collected for storage with the following structure (POST from client excludes the created_time property since this value is server-generated, and nesting the profile properties in an account_profile array since the /account service will manage nesting/ancestoring):
+In a document-store, the following values are collected for storage with the following structure (created_time property & nested structure is server-generated; not included in client POST):
 
 ```
 {
