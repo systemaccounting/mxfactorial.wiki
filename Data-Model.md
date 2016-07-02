@@ -41,11 +41,11 @@ account_profile is an array because historical versions are persisted to avoid d
 
 ### POST /transact
 
-A **[4D null vector](https://en.wikipedia.org/wiki/Minkowski_space#Causal_structure)** of *risk-free* value is measured when the *db_time* **AND** *cr_time* properties of a **[transaction](https://en.wikipedia.org/wiki/Action_(physics))** receive datetime values from [a pair](https://en.wikipedia.org/wiki/Spacetime_algebra#Spacetime_split) of debiting & crediting accounts.
+A **[bid](https://en.wikipedia.org/wiki/Bid_price)** is measured when the *db_time* property receives a datetime value from a debiting account, but is **NOT** received by the *cr_time* property from a crediting account (1/2 of a spacetime split identifying the location of a [potential](https://en.wikipedia.org/wiki/Electric_potential)).
 
-A **[bid](https://en.wikipedia.org/wiki/Bid_price)** is measured when the *db_time* property receives a datetime value from a debiting account, but is **NOT** received by the *cr_time* property from a crediting account.
+An **[ask](https://en.wikipedia.org/wiki/Ask_price)** is measured when the *cr_time* property receives a datetime value from a crediting account, but is **NOT** received by the *db_time* property from a debiting account (another potential half of a spacetime split).
 
-An **[ask](https://en.wikipedia.org/wiki/Ask_price)** is measured when the *cr_time* property receives a datetime value from a crediting account, but is **NOT** received by the *db_time* property from a debiting account.
+A **[4D null vector](https://en.wikipedia.org/wiki/Minkowski_space#Causal_structure)** of *risk-free* value is measured when the *db_time* **AND** *cr_time* properties of a **[transaction](https://en.wikipedia.org/wiki/Action_(physics))** receive datetime values from **[a pair](https://en.wikipedia.org/wiki/Spacetime_algebra#Spacetime_split)** of debiting & crediting accounts.
 
 For security, transaction property values are immutable. A transaction has the following structure after its execution by both parties:
 
