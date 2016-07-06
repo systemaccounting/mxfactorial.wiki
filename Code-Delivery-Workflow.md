@@ -1,11 +1,11 @@
 1. [Fork](https://github.com/systemaccounting/mxfactorial#fork-destination-box) & [follow](https://github.com/systemaccounting/mxfactorial/subscription) the mxfactorial project on Github ([help](https://help.github.com/articles/fork-a-repo/))  
-2. [Create pull request](https://help.github.com/articles/using-pull-requests/)  
+2. [Create a pull request](https://help.github.com/articles/using-pull-requests/) with an initial commit to publish your work in progress, thus enabling coordination with other developers  
 3. `npm install`  
     * IF a `gyp ERR! build error` is received during the installation of the kerberos package, then:  
       * `sudo apt-get update`  
       * `sudo apt-get install -y libkrb5-dev`  
       * `npm install` again  
-4. Edit the `BASE_URL` constant in the project's [/app/constants/index.js](https://github.com/systemaccounting/mxfactorial/blob/master/app/constants/index.js) with your local/development web server's address & port to connect the web client to the Datastore  
+4. Edit the `BASE_URL` constant in the project's [/app/constants/index.js](https://github.com/systemaccounting/mxfactorial/blob/master/app/constants/index.js) with your local/development web server's address & port  
 5. Per the relevant npm script in the project's package.json, launch a development web server to auto-refresh the browser after saving changes:  
     * IF using **local** IDE: `npm run dev`  
     * ELSE using **cloud** IDE: `npm run webdev`  
