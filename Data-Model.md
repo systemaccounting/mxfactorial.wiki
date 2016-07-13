@@ -55,9 +55,9 @@ For security, transaction property values are immutable. A transaction has the f
   "cr_author": "David",
   "rejection_time": "2016-06-27T23:42:10.307Z",
   "expiration_time": "2016-06-27T23:42:10.307Z",
-  "db_time": "10:01",
+  "db_time": "2016-06-27T23:42:10.307Z",
   "db_latlng": "40.7128,74.0059",
-  "cr_time": "10:02",
+  "cr_time": "2016-06-27T23:42:10.307Z",
   "cr_latlng": "40.7128,74.0059",
   "transaction_item": [
     {
