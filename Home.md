@@ -5,7 +5,7 @@
 ---  
 **Documentation**  
 
-[Data Model](https://github.com/systemaccounting/mxfactorial/wiki/Data-Model)  
+[Data Model](https://docs.google.com/document/d/1US0gamuV3ExzUWAnNHxdcfmUxB0tPbtxUBVRBmZKywA/edit?usp=sharing)  
 
 [Firebase](https://firebase.google.com/docs/server/setup)  
 a. [Run a Local Web Server for Development](https://firebase.google.com/docs/web/setup#run_a_local_web_server_for_development) using the [Firebase CLI](https://firebase.google.com/docs/cli/)  
